@@ -1,0 +1,17 @@
+{
+  "name": "aero-liam-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "express-rate-limit": "^8.0.1",
+    "dotenv": "^16.4.7",
+    "bcrypt": "^6.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "@google/genai": "^1.0.0"
+  }
+}
